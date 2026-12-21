@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://bundangprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:f1d46385737fe6b30e8025fb6a9c634d45cca7c3530d75271c459f7bc5ddda2a:52/+Ob5WPIdvMu1wVX31Ew==
